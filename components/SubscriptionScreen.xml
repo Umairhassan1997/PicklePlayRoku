@@ -11,7 +11,24 @@
                 <Rectangle width="1920" height="1080" translation="[0,0]" color="#121213" />
 
 <Poster  uri="pkg:/images/subBG.png" translation="[610,74]" width="700" height="394" />
-<Poster  uri="pkg:/images/subtext.png" translation="[468,808]" width="984" height="94" />
+            <Label
+                text="PicklePlay TV"
+                translation="[468,808]"
+                width="984"
+                height="50"
+                horizAlign="center"
+                vertAlign="center"
+                color="#FFFFFF"
+                font="font:LargeBoldSystemFont" />
+            <Label
+                text="Subscribe for unlimited live TV viewing"
+                translation="[468,858]"
+                width="984"
+                height="40"
+                horizAlign="center"
+                vertAlign="center"
+                color="#B0B0B0"
+                font="font:MediumSystemFont" />
  <Button id="btnMonthly" translation="[608,492]" height="292" minWidth="332"
             maxWidth="332" iconUri="" focusedIconUri="" showFocusFootprint="true"
             focusBitmapUri="pkg:/images/MUF.png"

@@ -1,19 +1,19 @@
 ' SubscriptionManager — subscription products and pro-user state
 
 function GetMonthlySubscriptionProductId() as String
-    return "Comfort_Couch_Monthly"
+    return "pickleplaymonthly"
 end function
 
 function GetYearlySubscriptionProductId() as String
-    return "Comfort_Couch_Yearly"
+    return "pickleplayyearly"
 end function
 
 function GetMonthlySubscriptionTitle() as String
-    return "Comfort Couch Monthly"
+    return "PicklePlay Monthly"
 end function
 
 function GetYearlySubscriptionTitle() as String
-    return "Comfort Couch Yearly"
+    return "PicklePlay Yearly"
 end function
 
 function GetMonthlySubscriptionPrice() as String
@@ -39,8 +39,11 @@ function GetAppScene() as Object
 end function
 
 function isUserPro() as Boolean
-    ' Subscriptions are not offered — all users have unlimited access
-    return true
+    scene = GetAppScene()
+    if scene = invalid
+        return false
+    end if
+    return scene.isSubscribed = true
 end function
 
 sub OnUserBecamePro()

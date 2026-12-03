@@ -5,7 +5,7 @@
             "name": "BrightScript Debug: Launch",
             "type": "brightscript",
             "request": "launch",
-            "host": "192.168.0.112",
+            "host": "192.168.0.115",
             "password": "0000",
             "rootDir": "${workspaceFolder}",
             "files": [
